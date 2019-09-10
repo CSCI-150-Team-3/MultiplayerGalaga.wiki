@@ -6,6 +6,6 @@ The wiki will be used primarily for record keeping. Any suggestions on what shou
 
 
 **Directories**
-* [Home](https://github.com/Hannsel101/CSCI150/wiki)
-* [Specifications](https://github.com/Hannsel101/CSCI150/wiki/Specifications)
-* [Meeting Information](https://github.com/Hannsel101/CSCI150/wiki/Meeting-Information)
+* [Home](https://github.com/CSCI-150-Team-3/MultiplayerGalaga/wiki)
+* [Specifications](https://github.com/CSCI-150-Team-3/MultiplayerGalaga/wiki/Meeting-Information)
+* [Meeting Information](https://github.com/CSCI-150-Team-3/MultiplayerGalaga/wiki/Specifications)
