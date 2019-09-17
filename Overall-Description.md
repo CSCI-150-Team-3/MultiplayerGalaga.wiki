@@ -7,7 +7,7 @@ The desktop app will need to have the option to connect to the internet for mult
 
 The web portal will need a database for players to store their characters. This database will store all player data and can be synced when players return to the portal and have made more progress in their games. This will be a great use for competitive online players who seek to play multiplayer more than play the offline storyline. Unfortunately the players that do not have internet will have to keep all data stored on their local device until they acquire internet connectivity. This database should only be used for tracking player progress and status not the core game or its data, that will be used by the host only.
 
-**2.2 Product Functions **
+**2.2 Product Functions**
 
 With the desktop application, a player will be immersed in a world of classic 8bit style sprites which will simulate science fiction fueled space battles! The desktop game will be a fun and challenging adventure with multiple levels of ever increasing difficulty in the campaign/ story mode. This game can be played without an internet connection and allows players to try for high scores and discover hidden secrets.
 
