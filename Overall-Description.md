@@ -1,5 +1,5 @@
 # Overall Description
-Product Perspective
+**2.1 Product Perspective**
 
 This project consists of two separate entities. The first is the desktop application that will be the entirety of the game. This will be playable by a local host player on a computer and will store local data such as a players character, in game user data such as unlockable ships or player progress, and preset highscores or player highscores. The second will need to be an internet portal for connecting with other players, challenging them, and saving local character data to the database for those with internet connectivity. 
 
@@ -7,7 +7,7 @@ The desktop app will need to have the option to connect to the internet for mult
 
 The web portal will need a database for players to store their characters. This database will store all player data and can be synced when players return to the portal and have made more progress in their games. This will be a great use for competitive online players who seek to play multiplayer more than play the offline storyline. Unfortunately the players that do not have internet will have to keep all data stored on their local device until they acquire internet connectivity. This database should only be used for tracking player progress and status not the core game or its data, that will be used by the host only.
 
- Product Functions 
+** 2.2 Product Functions **
 
 With the desktop application, a player will be immersed in a world of classic 8bit style sprites which will simulate science fiction fueled space battles! The desktop game will be a fun and challenging adventure with multiple levels of ever increasing difficulty in the campaign/ story mode. This game can be played without an internet connection and allows players to try for high scores and discover hidden secrets.
 
@@ -15,7 +15,7 @@ The desktop app, when connected to the internet, will allow the player to take a
 
 The web portal will be just another way for players to connect and either make friends or rivalries. The web will allow the player to boast and brag about their earned wins while making it easy to set up private multiplayer matches to help see who is the best in the galaxy!
 
- User Characteristics
+** 2.3 User Characteristics**
 
 There are only two types of users that will be interacting with the system: the players and the administrators. The players will be the ones who operate the desktop application and will be using the online web portal. The players will be able to play the game, in either campaign mode or multiplayer mode on the desktop application. The player will also be able to access the web portal where they can access their own and other players statuses and other game related material.
 
@@ -23,14 +23,14 @@ Administrators will be in charge of online activities. They will assist in error
 
 
 
- Constraints
+** 2.4 Constraints**
 
 The internet will be a constraint for features of the desktop application. Internet will be necessary for the web portal and the multiplayer function of the desktop app. The web portal will be constrained by the database storage. The database will have a limited amount of storage space so this will be an obvious constraint.
 
- Assumptions and Dependencies
+** 2.5 Assumptions and Dependencies**
 
 Since the program is run as a desktop app, we will assume that the host computer will have enough hard drive space to store the game, will have a graphics chip powerful enough to process the images, and a fast enough processor to support the game. Not having these will limit the experience of the game and diminish its value to the individual. 
 
- Apportioning of Requirements
+** 2.6 Apportioning of Requirements**
 
 In case of delay, this project will be scraped and dissolved.
