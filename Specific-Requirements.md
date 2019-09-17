@@ -1,4 +1,5 @@
 Specific requirements
+
 3.1 User Interfaces
 A user of the application should initially be presented with a title screen providing several options for the user to select(campaign, multiplayer, settings). Each selection will redirect the user to a different screen. The background of the title page should show a short clip of the multiplayer gameplay on repeat. Creating an online login is completely optional and is only required for syncing data to the server database and for multiplayer gameplay. The Campaign can be completed without providing login credentials.
 
