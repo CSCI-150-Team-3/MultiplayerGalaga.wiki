@@ -10,10 +10,14 @@ Row 5.
 
 Row 6. 
 
+Row 9. Renamed some of the pages for clarity.
+
 Row 10. The meetings page shows ongoing progress in the project for clients/users to monitor. It also serves as a reference to the development team.  At this time meetings will stay but the team can discuss tracking them elsewhere.
 
 Row 11. No change required. 
 
 Row 12. Formatting for the requirements page has been remediated.
 
-R
+Row 13. There is only one SRS linked. 
+
+
