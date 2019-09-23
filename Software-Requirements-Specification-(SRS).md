@@ -1,9 +1,7 @@
-Software Requirements Specifications
-
-Google Docs link to SRS:
+### Google Docs link to SRS:
 https://docs.google.com/document/d/1lSTpT7VmdV-zXloEckBWD5kvbulzBdhlYKRRLe-lv4k/edit?usp=sharing
 
-   # **1. Introduction**
+# **1. Introduction**
 
 **1.1 Purpose**
 
@@ -15,7 +13,7 @@ https://docs.google.com/document/d/1lSTpT7VmdV-zXloEckBWD5kvbulzBdhlYKRRLe-lv4k/
 
 **1.3 Definitions, acronyms and abbreviations**
 
-   # **2. Overall Description**
+# **2. Overall Description**
 
 **2.1 Product Perspective**
 
