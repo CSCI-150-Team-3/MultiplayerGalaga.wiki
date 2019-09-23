@@ -1,6 +1,6 @@
-Specific requirements
+**Specific requirements**
 
-3.1 User Interfaces
+**3.1 User Interfaces**
 A user of the application should initially be presented with a title screen providing several options for the user to select(campaign, multiplayer, settings). Each selection will redirect the user to a different screen. The background of the title page should show a short clip of the multiplayer gameplay on repeat. Creating an online login is completely optional and is only required for syncing data to the server database and for multiplayer gameplay. The Campaign can be completed without providing login credentials.
 
 The Campaign will provide a short tutorial and storyline for the game. It is recommended to play the campaign to learn all the game mechanics and become accustomed to the pace of the game. The Campaign will ramp up in difficulty until reaching the final stage.
@@ -9,7 +9,7 @@ The Multiplayer will match the user with another user through a custom matchmaki
 
 The settings menu will allow the user to change the volume of different audio components in the game. Customize the keybindings on their keyboards/gamepads. And also allow other small changes to the user experience such as brightness and resolution.
 
-3.1.2 Hardware interfaces
+**3.1.2 Hardware interfaces**
 The application will support hardware interfaces natively supported by the Unity development engine. This includes mouse, keyboard and gamepads.
 3.1.3 Software interfaces
 
@@ -22,11 +22,11 @@ This section includes the requirements that specify all the fundamental actions 
 	
 
 
-3.2.1 User Class 1 - The User
-3.2.1.1 Functional requirement 1.1
+**3.2.1 User Class 1 - The User**
+**3.2.1.1 Functional requirement 1.1**
 
-3.3 Performance requirements
-twi
-3.4 Design constraints
+**3.3 Performance requirements**
 
-3.5 Software system attributes
+**3.4 Design constraints**
+
+**3.5 Software system attributes**
