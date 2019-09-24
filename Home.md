@@ -12,5 +12,4 @@ The wiki will be used primarily for record keeping. Any suggestions on what shou
 * [3. Specific Requirements](https://github.com/CSCI-150-Team-3/MultiplayerGalaga/wiki/Specific-Requirements)
 * [4. Prioritization and Release Plan](https://github.com/CSCI-150-Team-3/MultiplayerGalaga/wiki/Prioritization-and-Release-Plan)
 * [Meeting Information](https://github.com/CSCI-150-Team-3/MultiplayerGalaga/wiki/Meeting-Information)
-* [Software Requirements Specifications (SRS)](https://github.com/CSCI-150-Team-3/MultiplayerGalaga/wiki/Software-Requirements-Specification-(SRS))
 
