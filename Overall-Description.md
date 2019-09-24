@@ -6,7 +6,7 @@
 * [Software Requirements Specifications (SRS)](https://github.com/CSCI-150-Team-3/MultiplayerGalaga/wiki/Software-Requirements-Specification-(SRS))
 <hr />
 
-# Overall Description
+# 2. Overall Description
 **2.1 Product Perspective**
 
 This project consists of two separate entities. The first is the desktop application that will be the entirety of the game. This will be playable by a local host player on a computer and will store local data such as a players character, in game user data such as unlockable ships or player progress, and preset highscores or player highscores. The second will need to be an internet portal for connecting with other players, challenging them, and saving local character data to the database for those with internet connectivity. 
