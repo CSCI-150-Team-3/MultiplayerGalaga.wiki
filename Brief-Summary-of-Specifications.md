@@ -8,7 +8,7 @@
 * [Software Requirements Specifications (SRS)](https://github.com/CSCI-150-Team-3/MultiplayerGalaga/wiki/Software-Requirements-Specification-(SRS))
 <hr />
 
-# Game Specifications
+# Brief Game Specifications
 * Game Engine: Unity 2D/3D
 * Game Type: 2D Arcade Shooter
 * Offline Single Player or Online Multiplayer with matchmaking.
