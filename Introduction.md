@@ -5,7 +5,6 @@
 * [3. Specific Requirements](https://github.com/CSCI-150-Team-3/MultiplayerGalaga/wiki/Specific-Requirements)
 * [4. Prioritization and Release Plan](https://github.com/CSCI-150-Team-3/MultiplayerGalaga/wiki/Prioritization-and-Release-Plan)
 * [Meeting Information](https://github.com/CSCI-150-Team-3/MultiplayerGalaga/wiki/Meeting-Information)
-* [Software Requirements Specifications (SRS)](https://github.com/CSCI-150-Team-3/MultiplayerGalaga/wiki/Software-Requirements-Specification-(SRS))
 <hr />
 
 # 1. Introduction
