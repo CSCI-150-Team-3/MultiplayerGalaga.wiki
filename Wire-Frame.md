@@ -8,4 +8,4 @@
 * [Wire Frame](https://github.com/CSCI-150-Team-3/MultiplayerGalaga/wiki/Wire-Frame)
 <hr />
 
-![Wire Frame V1](https://cdn.discordapp.com/attachments/618578714820870175/624432653642367015/Multiplayer_Galaga.png)
+![Wire Frame V1.2](https://cdn.discordapp.com/attachments/618578714820870175/626182317869760522/Multiplayer_Galaga_1.png)
