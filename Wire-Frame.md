@@ -1,1 +1,11 @@
+**Directories**
+* [Brief Summary of Specifications](https://github.com/CSCI-150-Team-3/MultiplayerGalaga/wiki/Brief-Summary-of-Specifications)
+* [1. Introduction](https://github.com/CSCI-150-Team-3/MultiplayerGalaga/wiki/Introduction)
+* [2. Overall Description](https://github.com/CSCI-150-Team-3/MultiplayerGalaga/wiki/Overall-Description)
+* [3. Specific Requirements](https://github.com/CSCI-150-Team-3/MultiplayerGalaga/wiki/Specific-Requirements)
+* [4. Prioritization and Release Plan](https://github.com/CSCI-150-Team-3/MultiplayerGalaga/wiki/Prioritization-and-Release-Plan)
+* [Meeting Information](https://github.com/CSCI-150-Team-3/MultiplayerGalaga/wiki/Meeting-Information)
+* [Wire Frame](https://github.com/CSCI-150-Team-3/MultiplayerGalaga/wiki/Wire-Frame)
+<hr />
+
 ![Wire Frame V1](https://cdn.discordapp.com/attachments/618578714820870175/624432653642367015/Multiplayer_Galaga.png)
