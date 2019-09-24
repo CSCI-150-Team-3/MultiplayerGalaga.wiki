@@ -1,3 +1,11 @@
+**Directories**
+* [Brief Summary of Specifications](https://github.com/CSCI-150-Team-3/MultiplayerGalaga/wiki/Brief-Summary-of-Specifications)
+* [Meeting Information](https://github.com/CSCI-150-Team-3/MultiplayerGalaga/wiki/Meeting-Information)
+* [Overall Description](https://github.com/CSCI-150-Team-3/MultiplayerGalaga/wiki/Overall-Description)
+* [Specific Requirements](https://github.com/CSCI-150-Team-3/MultiplayerGalaga/wiki/Specific-Requirements)
+* [Software Requirements Specifications (SRS)](https://github.com/CSCI-150-Team-3/MultiplayerGalaga/wiki/Software-Requirements-Specification-(SRS))
+<hr />
+
 # Specific requirements
 
 **3.1 User Interfaces**
