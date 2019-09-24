@@ -9,3 +9,7 @@
 <hr />
 
 # 4. Prioritization and Release Plan
+
+**4.1 Choice of prioritization method**
+
+**4.2 Release Plan**
