@@ -8,7 +8,7 @@ WORK IN PROGRESS
 
 **Row 3, & 5.** Removed most bubble comments on things that are self explanatory but left bubble comments that explain unexplained things. 
 
-**Row 6.** Included a back button to go back to previous window
+**Row 6.** Included a back button to go back to previous window with arrows indicating which window they lead back to.
 
 **Row 7, 8 & 9.** Fixed Typo should be seen as "Multiplayer Galaga"
 
