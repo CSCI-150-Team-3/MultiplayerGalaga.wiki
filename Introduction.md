@@ -12,10 +12,10 @@
 
 **1.1 Purpose**
 
-* This document will present a detailed description of the requirements for the Multiplayer Galaga game. This document is intended to be used as a guideline during the development of the game. It will clearly describe the required features and constraints for the first version.
+This document will present a detailed description of the requirements for the Multiplayer Galaga game. This document is intended to be used as a guideline during the development of the game. It will clearly describe the required features and constraints for the first version.
 
 **1.2 Scope**
 
-* The Multiplayer Galaga game will be a desktop based entertainment product designed for single or multiplayer play. The application will be provided for free and will require an active network connection for multiplayer play. Players past play statistics will be retained in a database for future play and use in matchmaking for multiplayer.
+The Multiplayer Galaga game will be a desktop based entertainment product designed for single or multiplayer play. The application will be provided for free and will require an active network connection for multiplayer play. Players past play statistics will be retained in a database for future play and use in matchmaking for multiplayer.
 
 **1.3 Definitions, acronyms and abbreviations**
