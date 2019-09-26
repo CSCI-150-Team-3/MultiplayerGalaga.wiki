@@ -8,7 +8,7 @@
 
 **Row 6.** Included a back button to go back to previous window with arrows indicating which window they lead back to.
 
-**Row 7, 8 & 9.** Fixed Typo should be seen as "Multiplayer Galaga"
+**Row 7, 8 & 9.** Fixed Typo "C" should be seen as "Multiplayer Galaga"
 
 **Row 10.**
 
