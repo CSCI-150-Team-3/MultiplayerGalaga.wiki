@@ -17,3 +17,9 @@
 | [9/5/19](https://github.com/CSCI-150-Team-3/MultiplayerGalaga/wiki/First-general-meeting)  | McFsk 208  | In Person  |
 | [9/10/19](https://github.com/CSCI-150-Team-3/MultiplayerGalaga/wiki/2nd-general-meeting)  | McFsk 208  | In Person  |
 | [9/12/19](https://github.com/CSCI-150-Team-3/MultiplayerGalaga/wiki/3rd-general-meeting)  | McFsk 208  | In Person  |
+| [9/17/19]  | McFsk 208  | In Person  |
+| [9/19/19]  | McFsk 208  | In Person  |
+| [9/24/19]  | McFsk 208  | In Person  |
+| [9/26/19]  | McFsk 208  | In Person  |
+| [10/1/19]  | McFsk 208  | In Person  |
+| [10/3/19]  | McFsk 208  | In Person  |
