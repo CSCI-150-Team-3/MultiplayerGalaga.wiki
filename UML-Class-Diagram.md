@@ -10,4 +10,4 @@
 * [UML Class Diagram](https://github.com/CSCI-150-Team-3/MultiplayerGalaga/wiki/UML-Class-Diagram)
 <hr />
 
-![UML Class Diagram V1.0](https://cdn.discordapp.com/attachments/618578714820870175/629884811581980702/PROJ_Use_Case_Diagram_Multiplayer_Galaga.png)
+![UML Class Diagram V1.0](https://github.com/CSCI-150-Team-3/MultiplayerGalaga/blob/master/multiplayerClassDiagram.jpg)
