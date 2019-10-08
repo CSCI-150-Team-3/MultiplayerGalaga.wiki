@@ -34,13 +34,12 @@ A network connection (wired or wireless) will be required for multiplayer matchm
 
 **3.2 Functional Requirements**
 
-This section includes the requirements that specify all the fundamental actions of the software system.
-	
+### FR:ID 1
+* Menus for traversing the differen
+
 
 
 **3.2.1 User Class 1 - The User**
-
-**3.2.1.1 Functional requirement 1.1**
 
 **3.3 Performance requirements**
 
