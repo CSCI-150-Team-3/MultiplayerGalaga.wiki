@@ -7,6 +7,7 @@
 * [Meeting Information](https://github.com/CSCI-150-Team-3/MultiplayerGalaga/wiki/Meeting-Information)
 * [Wire Frame](https://github.com/CSCI-150-Team-3/MultiplayerGalaga/wiki/Wire-Frame)
 * [UML Use-Case Diagram](https://github.com/CSCI-150-Team-3/MultiplayerGalaga/wiki/UML-Use-Case-Diagram)
+* [UML Class Diagram](https://github.com/CSCI-150-Team-3/MultiplayerGalaga/wiki/UML-Class-Diagram)
 <hr />
 
 ![UML Use-Case Diagram V1.0](https://cdn.discordapp.com/attachments/618578714820870175/629884811581980702/PROJ_Use_Case_Diagram_Multiplayer_Galaga.png)
