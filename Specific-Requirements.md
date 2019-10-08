@@ -33,9 +33,24 @@ The application will support hardware interfaces natively supported by the Unity
 A network connection (wired or wireless) will be required for multiplayer matchmaking. A simple chat interface will be provided for matched players to communicate during and after the game. This will serve as a way to make new friends for private matches.
 
 **3.2 Functional Requirements**
-
-### FR:ID 1
-* Menus for traversing the differen
+* FR:ID 1
+    * Menus for traversing the application.
+* FR:ID 2
+    * Implement smooth and intuitive gameplay mechanics. (moving and shooting)
+* FR:ID 3
+    * Enemy AI game-play mechanics
+* FR:ID 4
+    * Sound asset implementation
+* FR:ID 5
+    * Texture asset creation and implementation
+* FR:ID 6
+    * Display: game-play scene and user HUD layout
+* FR:ID 7
+    * Keybinding Selection
+* FR:ID 8
+    * Networking layer protocols using Unity Transport Layer API
+* FR:ID 9
+    * Databasing using SQL
 
 
 
