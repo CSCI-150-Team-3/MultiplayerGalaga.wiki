@@ -21,9 +21,9 @@
 
 **Row 7, 8 & 9.** Fixed Typo "C" should be seen as "Multiplayer Galaga"
 
-**Row 10.**
+**Row 10.** Not needed
 
-**Row 11.** 
+**Row 11.** Not needed
 
 **Row 12.** Removed most bubble comments on things that are self explanatory but left bubble comments that explain unexplained things. 
 
