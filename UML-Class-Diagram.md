@@ -9,4 +9,5 @@
 * [UML Class Diagram](https://github.com/CSCI-150-Team-3/MultiplayerGalaga/wiki/UML-Class-Diagram)
 <hr />
 
+*prone to change*
 ![UML Class Diagram V1.0](https://github.com/CSCI-150-Team-3/MultiplayerGalaga/blob/master/multiplayerClassDiagram.jpg)
