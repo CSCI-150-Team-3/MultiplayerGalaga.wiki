@@ -10,4 +10,4 @@
 <hr />
 
 *prone to change*
-![UML Use-Case Diagram V1.0](https://cdn.discordapp.com/attachments/618578714820870175/631257853570580480/PROJ_Use_Case_Diagram_Multiplayer_Galaga.png)
+![UML Use-Case Diagram V1.0](https://cdn.discordapp.com/attachments/618578714820870175/646459556725260308/PROJ_Use_Case_Diagram_Multiplayer_Galaga.png)
