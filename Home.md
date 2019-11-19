@@ -1,4 +1,4 @@
-# Welcome to the MultiplayerGalaga wiki!
+# Welcome to the Universal Dominion wiki!
 
 
 
