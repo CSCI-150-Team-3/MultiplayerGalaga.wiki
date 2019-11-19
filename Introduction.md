@@ -20,3 +20,25 @@ This document will present a detailed description of the requirements for the Mu
 The Multiplayer Galaga game will be a desktop based entertainment product designed for single or multiplayer play. The application will be provided for free and will require an active network connection for multiplayer play. Players past play statistics will be retained in a database for future play and use in matchmaking for multiplayer.
 
 **1.3 Definitions, acronyms and abbreviations**
+
+<table class="tg">
+  <tr>
+    <th class="tg-yw4l"><b>Terms</b></th>
+    <th class="tg-yw4l"><b>Definitions</b></th>
+   
+  </tr>
+  <tr>
+    <td class="tg-yw4l">User</td>
+    <td class="tg-yw4l">Someone who interacts with the game desktop application</td>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">Server</td>
+    <td class="tg-yw4l">Networking server which allows for players to play with each other</td>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">Database</td>
+    <td class="tg-yw4l">Database containing username and password of a user</td>
+  </tr>
+</table>
+
+
