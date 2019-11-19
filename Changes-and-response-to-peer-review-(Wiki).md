@@ -17,9 +17,9 @@
 
 **Row 4 & 15.** Specific database has not yet been decided upon. Wiki will be updated once a final decision has been made.
 
-**Row 5.** 
+**Row 5.** Not Needed
 
-**Row 6.** 
+**Row 6.** Not Needed
 
 **Row 9.** Renamed some of the pages for clarity.
 
@@ -27,9 +27,9 @@
 
 **Row 11.** No change required. 
 
-**Row 12.** Formatting for the requirements page has been remediated.
+**Row 12.** Formatting for the requirements page has been re-mediated.
 
-**Row 13.** There is only one SRS linked. 
+**Row 13.** There is only one Software Requirements Specifications (SRS) linked. 
 
 **Row 18-19.** Meeting page titles adjusted for clarity.
 
