@@ -28,12 +28,12 @@ The Multiplayer Galaga game will be a desktop based entertainment product design
    
   </tr>
   <tr>
-    <td class="tg-yw4l">User</td>
+    <td class="tg-yw4l">Player</td>
     <td class="tg-yw4l">Someone who interacts with the game desktop application</td>
   </tr>
   <tr>
     <td class="tg-yw4l">Server</td>
-    <td class="tg-yw4l">Networking server which allows for players to play with each other</td>
+    <td class="tg-yw4l">Unity Photon networking server which allows for players to play with each other</td>
   </tr>
   <tr>
     <td class="tg-yw4l">Database</td>
