@@ -45,7 +45,7 @@ This section includes the requirements that specify all the fundamental actions 
     * Dependencies: None
 
 * **FR: ID 2**
-    * Title: Campaign
+    * Title: Campaign 
     * Description: Start the single player campaign
     * Rational: Used to start the single player game
     * Dependencies: ID1
@@ -60,12 +60,6 @@ This section includes the requirements that specify all the fundamental actions 
     * Title: Settings
     * Description: Directs users to the settings menu
     * Rational: Users will be able to change volume and brightness
-    * Dependencies: ID1
-
-* **FR: ID 5**
-    * Title: Quit
-    * Description: Closes the application
-    * Rational: So that users can close the game application
     * Dependencies: ID1
 
 * **FR: ID 5**
