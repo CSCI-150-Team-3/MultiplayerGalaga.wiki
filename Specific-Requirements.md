@@ -76,5 +76,5 @@ This section includes the non-functional requirements of the software system.
 * **NFR: ID 4**
     * Title: Scalability
     * Desc: Overall system requirements are low and performance is high leaving much room for more content
-    * Rat: Game system is easy to run and can run on most systems and is still prone to more changes 
+    * Rat: Game system is easy to run, doesn't require high GPU or CPU requirements 
 
