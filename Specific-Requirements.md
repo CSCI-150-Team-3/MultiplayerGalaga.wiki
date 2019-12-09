@@ -38,9 +38,43 @@ A network connection (wired or wireless) will be required for multiplayer matchm
 
 This section includes the requirements that specify all the fundamental actions of the software system.
 
-* FR:ID 1
-    * Menus for traversing the application.
-* FR:ID 2
+* **FR: ID 1**
+    * Title: Main Menu
+    * Desc: Displays Campaign, Multiplayer, and Settings Buttons
+    * Rat: So players can navigate through the menus
+    * Dep: None
+
+* **FR: ID 2**
+    * Title: Campaign
+    * Desc: Start the single player campaign
+    * Rat: Used to start the single player game
+    * Dep: ID1
+
+* **FR: ID 3**
+    * Title: Multiplayer
+    * Desc: Brings User to the multiplayer menu
+    * Rat: So players can navigate through the menus
+    * Dep: ID1
+
+* **FR: ID 4**
+    * Title: Settings
+    * Desc: Directs users to the settings menu
+    * Rat: Users will be able to change volume and brightness
+    * Dep: ID1
+
+* **FR: ID 5**
+    * Title: Quit
+    * Desc: Closes the application
+    * Rat: So that users can close the game application
+    * Dep: ID1
+
+* **FR: ID 5**
+    * Title: Quit
+    * Desc: Closes the application
+    * Rat: So that users can close the game application
+    * Dep: ID1
+
+* FR:ID 2 
     * Implement smooth and intuitive game play mechanics. (moving and shooting)
 * FR:ID 3
     * Enemy AI game-play mechanics
@@ -62,19 +96,22 @@ This section includes the requirements that specify all the fundamental actions 
 This section includes the non-functional requirements of the software system.
 
 * **NFR: ID 1**
-    * Title: Usability
+    * Title: **Usability**
     * Desc: The UI is simple and user friendly.
     * Rat: The system and the buttons are sufficient enough to convey information to the user which will indicate the user how to use and play the game.
+
 * **NFR: ID 2**
-    * Title: Availability
+    * Title: **Availability**
     * Desc: Updates and new features will not affect the current state of the game unless a big update occurs. 
     * Rat: The system and the buttons are sufficient enough to convey information to the user which will indicate the user how to use and play the game.
+
 * **NFR: ID 3**
-    * Title: Efficiency
+    * Title: **Efficiency**
     * Desc: No FPS drops, lag or delay, instantaneous response time within the UI or game
     * Rat: Fast response time is needed for this game.
+
 * **NFR: ID 4**
-    * Title: Scalability
+    * Title: **Scalability**
     * Desc: Overall system requirements are low and performance is high leaving much room for more content
     * Rat: Game system is easy to run, doesn't require high GPU or CPU requirements 
 
