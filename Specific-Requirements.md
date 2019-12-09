@@ -40,50 +40,57 @@ This section includes the requirements that specify all the fundamental actions 
 
 * **FR: ID 1**
     * Title: **Main Menu**
-    * Description: Displays Campaign, Multiplayer, and Settings Buttons
-    * Rationale: So players can navigate through the menus
+    * Description: Displays Campaign, Multiplayer, and Settings Buttons.
+    * Rationale: So players can navigate through the menus.
     * Dependencies: None
 
 * **FR: ID 2**
     * Title: **Campaign** 
-    * Description: Start the single player campaign
-    * Rationale: Used to start the single player game
+    * Description: Start the single player campaign.
+    * Rationale: Used to start the single player game.
     * Dependencies: ID1
 
 * **FR: ID 3**
     * Title: **Multiplayer**
-    * Description: Brings User to the multiplayer menu
-    * Rationale: So players can navigate through the menus
+    * Description: Brings User to the multiplayer menu.
+    * Rationale: So players can navigate through the  multiplayer menus.
     * Dependencies: ID1
 
 * **FR: ID 4**
     * Title: **Settings**
-    * Description: Directs users to the settings menu
-    * Rationale: Users will be able to change volume and brightness
+    * Description: Directs users to the settings menu.
+    * Rationale: Users will be able to change Video and Audio settings.
     * Dependencies: ID1
 
 * **FR: ID 5**
     * Title: **Quit**
-    * Description: Closes the application
-    * Rationale: So that users can close the game application
+    * Description: Closes the application.
+    * Rationale: So that users can close the game application.
     * Dependencies: ID1
 
-* FR:ID 2 
-    * Implement smooth and intuitive game play mechanics. (moving and shooting)
-* FR:ID 3
-    * Enemy AI game-play mechanics
-* FR:ID 4
-    * Sound asset implementation
-* FR:ID 5
-    * Texture asset creation and implementation
-* FR:ID 6
-    * Display: game-play scene and user HUD layout
-* FR:ID 7
-    * Keybinding Selection
-* FR:ID 8
-    * Networking layer protocols using Unity Transport Layer API
-* FR:ID 9
-    * Data-basing using MySQL (XAMPP)
+* **FR: ID 6**
+    * Title: **Single Player Game Scene**
+    * Description: User's can access the game scene and play the campaign.
+    * Rationale: So that user's will be able to play the single player portion of the game.
+    * Dependencies: ID1, ID2
+
+* **FR: ID 7**
+    * Title: **Login**
+    * Description: Users will be able to enter their username and password.
+    * Rationale: So that users can create an account.
+    * Dependencies: ID1, ID3
+
+* **FR: ID 8**
+    * Title: **Register**
+    * Description: User's can create an account.
+    * Rationale: So that users can use their username and password credentials to login.
+    * Dependencies: ID1, ID3, ID5
+
+* **FR: ID 9**
+    * Title: **Multiplayer Game Scene**
+    * Description: User's can access the multiplayer game scene instanced for two users.
+    * Rationale: So that a user can play with another user.
+    * Dependencies: ID1, ID2, ID3
 
 **3.2.1 Non-Functional Requirements**
 
