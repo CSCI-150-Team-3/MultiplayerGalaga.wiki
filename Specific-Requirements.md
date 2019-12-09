@@ -57,10 +57,24 @@ This section includes the requirements that specify all the fundamental actions 
 * FR:ID 9
     * Data-basing using MySQL (XAMPP)
 
-**3.2.1 User Class 1 - The User**
+**3.2.1 Non-Functional Requirements**
 
-**3.3 Performance requirements**
+This section includes the non-functional requirements of the software system.
 
-**3.4 Design constraints**
+* **NFR: ID 1**
+    * Title: Usability
+    * Desc: The UI is simple and user friendly.
+    * Rat: The system and the buttons are sufficient enough to convey information to the user which will indicate the user how to use and play the game.
+* **NFR: ID 2**
+    * Title: Availability
+    * Desc: Updates and new features will not affect the current state of the game unless a big update occurs. 
+    * Rat: The system and the buttons are sufficient enough to convey information to the user which will indicate the user how to use and play the game.
+* **NFR: ID 3**
+    * Title: Efficiency
+    * Desc: No FPS drops, lag or delay, instantaneous response time within the UI or game
+    * Rat: Fast response time is needed for this game.
+* **NFR: ID 4**
+    * Title: Scalability
+    * Desc: Overall system requirements are low and performance is high leaving much room for more content
+    * Rat: Game system is easy to run and can run on most systems and is still prone to more changes 
 
-**3.5 Software system attributes**
