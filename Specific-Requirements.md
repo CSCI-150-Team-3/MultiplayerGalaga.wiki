@@ -41,31 +41,31 @@ This section includes the requirements that specify all the fundamental actions 
 * **FR: ID 1**
     * Title: **Main Menu**
     * Description: Displays Campaign, Multiplayer, and Settings Buttons
-    * Rational: So players can navigate through the menus
+    * Rationale: So players can navigate through the menus
     * Dependencies: None
 
 * **FR: ID 2**
     * Title: **Campaign** 
     * Description: Start the single player campaign
-    * Rational: Used to start the single player game
+    * Rationale: Used to start the single player game
     * Dependencies: ID1
 
 * **FR: ID 3**
     * Title: **Multiplayer**
     * Description: Brings User to the multiplayer menu
-    * Rational: So players can navigate through the menus
+    * Rationale: So players can navigate through the menus
     * Dependencies: ID1
 
 * **FR: ID 4**
     * Title: **Settings**
     * Description: Directs users to the settings menu
-    * Rational: Users will be able to change volume and brightness
+    * Rationale: Users will be able to change volume and brightness
     * Dependencies: ID1
 
 * **FR: ID 5**
     * Title: **Quit**
     * Description: Closes the application
-    * Rational: So that users can close the game application
+    * Rationale: So that users can close the game application
     * Dependencies: ID1
 
 * FR:ID 2 
@@ -91,21 +91,22 @@ This section includes the non-functional requirements of the software system.
 
 * **NFR: ID 1**
     * Title: **Usability**
-    * Desc: The UI is simple and user friendly.
-    * Rat: The system and the buttons are sufficient enough to convey information to the user which will indicate the user how to use and play the game.
+    * Description: The UI is simple and user friendly.
+    * Rationale: The system and the buttons are sufficient enough to convey information to the user which will indicate the user how to use and play the game.
 
 * **NFR: ID 2**
     * Title: **Availability**
-    * Desc: Updates and new features will not affect the current state of the game unless a big update occurs. 
-    * Rat: The system and the buttons are sufficient enough to convey information to the user which will indicate the user how to use and play the game.
+    * Desccription: Updates and new features will not affect the current state of the game unless a big update occurs. 
+    * Rationale: The system and the buttons are sufficient enough to convey information to the user which will indicate the user how to use and play the game.
 
 * **NFR: ID 3**
     * Title: **Efficiency**
     * Desc: No FPS drops, lag or delay, instantaneous response time within the UI or game
-    * Rat: Fast response time is needed for this game.
+    * Rationale: Fast response time is needed for this game.
 
 * **NFR: ID 4**
     * Title: **Scalability**
-    * Desc: Overall system requirements are low and performance is high leaving much room for more content
-    * Rat: Game system is easy to run, doesn't require high GPU or CPU requirements 
+    * Description: Game system is easy to run, doesn't require high GPU or CPU requirements 
+    * Rationale: Overall system requirements are low and performance is high leaving much room for more content
+    
 
