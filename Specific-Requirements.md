@@ -40,39 +40,39 @@ This section includes the requirements that specify all the fundamental actions 
 
 * **FR: ID 1**
     * Title: Main Menu
-    * Desc: Displays Campaign, Multiplayer, and Settings Buttons
-    * Rat: So players can navigate through the menus
-    * Dep: None
+    * Description: Displays Campaign, Multiplayer, and Settings Buttons
+    * Rational: So players can navigate through the menus
+    * Dependencies: None
 
 * **FR: ID 2**
     * Title: Campaign
-    * Desc: Start the single player campaign
-    * Rat: Used to start the single player game
-    * Dep: ID1
+    * Description: Start the single player campaign
+    * Rational: Used to start the single player game
+    * Dependencies: ID1
 
 * **FR: ID 3**
     * Title: Multiplayer
-    * Desc: Brings User to the multiplayer menu
-    * Rat: So players can navigate through the menus
-    * Dep: ID1
+    * Description: Brings User to the multiplayer menu
+    * Rational: So players can navigate through the menus
+    * Dependencies: ID1
 
 * **FR: ID 4**
     * Title: Settings
-    * Desc: Directs users to the settings menu
-    * Rat: Users will be able to change volume and brightness
-    * Dep: ID1
+    * Description: Directs users to the settings menu
+    * Rational: Users will be able to change volume and brightness
+    * Dependencies: ID1
 
 * **FR: ID 5**
     * Title: Quit
-    * Desc: Closes the application
-    * Rat: So that users can close the game application
-    * Dep: ID1
+    * Description: Closes the application
+    * Rational: So that users can close the game application
+    * Dependencies: ID1
 
 * **FR: ID 5**
     * Title: Quit
-    * Desc: Closes the application
-    * Rat: So that users can close the game application
-    * Dep: ID1
+    * Description: Closes the application
+    * Rational: So that users can close the game application
+    * Dependencies: ID1
 
 * FR:ID 2 
     * Implement smooth and intuitive game play mechanics. (moving and shooting)
