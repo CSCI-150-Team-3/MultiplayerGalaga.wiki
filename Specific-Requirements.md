@@ -39,31 +39,31 @@ A network connection (wired or wireless) will be required for multiplayer matchm
 This section includes the requirements that specify all the fundamental actions of the software system.
 
 * **FR: ID 1**
-    * Title: Main Menu
+    * Title: **Main Menu**
     * Description: Displays Campaign, Multiplayer, and Settings Buttons
     * Rational: So players can navigate through the menus
     * Dependencies: None
 
 * **FR: ID 2**
-    * Title: Campaign 
+    * Title: **Campaign** 
     * Description: Start the single player campaign
     * Rational: Used to start the single player game
     * Dependencies: ID1
 
 * **FR: ID 3**
-    * Title: Multiplayer
+    * Title: **Multiplayer**
     * Description: Brings User to the multiplayer menu
     * Rational: So players can navigate through the menus
     * Dependencies: ID1
 
 * **FR: ID 4**
-    * Title: Settings
+    * Title: **Settings**
     * Description: Directs users to the settings menu
     * Rational: Users will be able to change volume and brightness
     * Dependencies: ID1
 
 * **FR: ID 5**
-    * Title: Quit
+    * Title: **Quit**
     * Description: Closes the application
     * Rational: So that users can close the game application
     * Dependencies: ID1
