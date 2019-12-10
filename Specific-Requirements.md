@@ -114,7 +114,7 @@ This section includes the non-functional requirements of the software system.
 
 * **NFR: ID 3**
     * Title: **Efficiency**
-    * Desc: No FPS drops, lag or delay, instantaneous response time within the UI or game
+    * Description: No FPS drops, lag or delay, instantaneous response time within the UI or game
     * Rationale: Fast response time is needed for this game.
 
 * **NFR: ID 4**
