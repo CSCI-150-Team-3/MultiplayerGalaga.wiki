@@ -42,7 +42,7 @@ This section includes the requirements that specify all the fundamental actions 
     * Title: **Main Menu**
     * Description: Displays Campaign, Multiplayer, and Settings Buttons.
     * Rationale: So players can navigate through the menus.
-    * Dependencies: None
+    * Dependencies: ID2, ID3, ID4
 
 * **FR: ID 2**
     * Title: **Campaign** 
