@@ -8,4 +8,4 @@
 * [UML Class Diagram](https://github.com/CSCI-150-Team-3/MultiplayerGalaga/wiki/UML-Class-Diagram)
 <hr />
 
-![Wire Frame V1.4](https://cdn.discordapp.com/attachments/384439181151043587/653834909802168320/PROJ_Use_Case_Diagram_Multiplayer_Galaga.png)
+![Wire Frame V1.4](https://cdn.discordapp.com/attachments/384439181151043587/653835211888656384/UPDATED___PROJ_Wireframe_Multiplayer_Galaga_1.png)
