@@ -70,7 +70,7 @@ This section includes the requirements that specify all the fundamental actions 
 
 * **FR: ID 6**
     * Title: **Single Player Game Scene**
-    * Description: User's can access the game scene and play the campaign.
+    * Description: Users can access the game scene and play the campaign.
     * Rationale: So that user's will be able to play the single player portion of the game.
     * Dependencies: ID1, ID2
 
@@ -109,7 +109,7 @@ This section includes the non-functional requirements of the software system.
 
 * **NFR: ID 2**
     * Title: **Availability**
-    * Desccription: Updates and new features will not affect the current state of the game unless a big update occurs. 
+    * Description: Updates and new features will not affect the current state of the game unless a big update occurs. 
     * Rationale: The system and the buttons are sufficient enough to convey information to the user which will indicate the user how to use and play the game.
 
 * **NFR: ID 3**
