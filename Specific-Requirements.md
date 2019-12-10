@@ -87,6 +87,12 @@ This section includes the requirements that specify all the fundamental actions 
     * Dependencies: ID1, ID3, ID5
 
 * **FR: ID 9**
+    * Title: **Matchmaking**
+    * Description: Looking for other players
+    * Rationale: User is searching for other players to have a multiplayer game session.
+    * Dependencies: ID1, ID3, ID7
+
+* **FR: ID 10**
     * Title: **Multiplayer Game Scene**
     * Description: User's can access the multiplayer game scene instanced for two users.
     * Rationale: So that a user can play with another user.
