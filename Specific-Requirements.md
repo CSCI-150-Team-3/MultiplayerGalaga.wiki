@@ -8,7 +8,7 @@
 * [UML Class Diagram](https://github.com/CSCI-150-Team-3/MultiplayerGalaga/wiki/UML-Class-Diagram)
 <hr />
 
-# 3. Specific requirements
+# 3. Specific Requirements
 
 **3.1 User Interfaces**
 
