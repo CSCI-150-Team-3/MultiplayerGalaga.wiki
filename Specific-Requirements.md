@@ -108,18 +108,18 @@ This section includes the non-functional requirements of the software system.
     * Rationale: The system and the buttons are sufficient enough to convey information to the user which will indicate the user how to use and play the game.
 
 * **NFR: ID 2**
-    * Title: **Availability**
-    * Description: Updates and new features will not affect the current state of the game unless a big update occurs. 
-    * Rationale: The system and the buttons are sufficient enough to convey information to the user which will indicate the user how to use and play the game.
-
-* **NFR: ID 3**
     * Title: **Efficiency**
     * Description: No FPS drops, lag or delay, instantaneous response time within the UI or game
     * Rationale: Fast response time is needed for this game.
 
-* **NFR: ID 4**
+* **NFR: ID 3**
     * Title: **Scalability**
     * Description: Game system is easy to run, doesn't require high GPU or CPU requirements 
     * Rationale: Overall system requirements are low and performance is high leaving much room for more content
+
+* **NFR: ID 4**
+    * Title: **Availability**
+    * Description: Updates and new features will not affect the current state of the game unless a big update occurs. 
+    * Rationale: So that the game stays familiar to users
     
 
